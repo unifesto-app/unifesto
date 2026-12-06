@@ -13,4 +13,7 @@ if (require('react-native').Platform.OS === 'android') {
   registerWidgetTaskHandler(require('./src/widgets/android/widgetTaskHandler').widgetTaskHandler);
 }
 
-require('expo-router/entry');
+// Final release (6 Dec 2026): Unifesto has closed, so the app is one screen
+// that sends people to heyorbit.in. The router and its routes no longer load.
+const { registerRootComponent } = require('expo');
+registerRootComponent(require('./src/MovedToOrbit').default);
