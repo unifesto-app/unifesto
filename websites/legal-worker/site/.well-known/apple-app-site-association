@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "9AH3Z5C5DH.com.unifesto.app",
+        "paths": [
+          "/event/*",
+          "/space/*",
+          "/claim/*",
+          "/qr/*",
+          "/signup"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "9AH3Z5C5DH.com.unifesto.app"
+    ]
+  }
+}
