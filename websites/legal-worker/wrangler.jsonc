@@ -1,0 +1,13 @@
+{
+  // Unifesto's legal pages and app-link files, kept after the Unifesto server was shut down (7 Dec 2026).
+  // Static copies of the live pages at www.unifesto.app; everything else on unifesto.app redirects to heyorbit.in
+  // by the zone's redirect rule. The bare domain sends people to www, except the app-link files.
+  // The pages in site/ were copied from the live site on 7 Dec 2026 (Next scripts removed). Deploy: npx wrangler deploy.
+  // Routes ({www.,}unifesto.app/privacy*, /terms*, /_next/*, /.well-known/*) are set on the zone, not here.
+  "name": "unifesto-legal",
+  "account_id": "51201b7e15c23a5e9d91315d80d9f1eb",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "./site", "binding": "ASSETS", "not_found_handling": "none", "run_worker_first": true }
+}
